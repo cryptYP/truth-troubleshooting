@@ -1,0 +1,55 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
+
+# ---- Node / Next.js ----
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.turbo/
+.pnpm-store/
+
+# ---- Env / secrets ----
+.env
+.env.local
+.env.*.local
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Editors ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Project-specific ----
+# KuzuDB database files
+storage/*
+!storage/.gitkeep
+backend/storage/
+
+# Real deck / transcript data — synthetic only may be committed if needed,
+# but real founder materials stay local.
+fixtures/*.pdf
+fixtures/*.vtt
+fixtures/*.txt
+fixtures/*.json
+!fixtures/.gitkeep
+
+# ---- Logs / worker state ----
+*.log
+.arq*

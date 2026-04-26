@@ -1,0 +1,96 @@
+{
+  "company_name": "Synthara",
+  "insights": [
+    {
+      "kind": "contradiction",
+      "summary": "Founder claims $10k MRR as current but transcript reveals it is a projection, not realized revenue.",
+      "citations": [
+        {"source_id": "transcript:t-00:01:15", "quote": "projected to hit $10k MRR by end of Q2, though we haven't reached that milestone yet"}
+      ]
+    },
+    {
+      "kind": "hidden_relation",
+      "summary": "Synthara's core wedge — CFO workflow automation for SMBs — directly overlaps with Ramp's upcoming SMB tier announced in March 2024.",
+      "citations": [
+        {"source_id": "url:https://techcrunch.com/2024/03/ramp-smb", "quote": "Ramp expands downmarket with SMB-focused expense automation suite"}
+      ]
+    },
+    {
+      "kind": "value_prop",
+      "summary": "The platform reduces month-end close time by ~40% for SMBs through automated categorization and approval workflows.",
+      "citations": [
+        {"source_id": "deck:p7", "quote": "customers report 40% reduction in close cycle after 60-day onboarding"}
+      ]
+    },
+    {
+      "kind": "value_degradation",
+      "summary": "Value proposition weakens as company scales: enterprise customers need integrations (NetSuite, SAP) that are not on the roadmap.",
+      "citations": [
+        {"source_id": "deck:p12", "quote": "current integrations: QuickBooks, Xero — enterprise ERP integrations planned for 2025"}
+      ]
+    }
+  ],
+  "market": {
+    "niche": "AI-native spend management for SMBs (20-200 employees)",
+    "key_players": [
+      {
+        "name": "Brex",
+        "note": "Targets hypergrowth startups; recently shifted upmarket to enterprise, leaving SMB gap.",
+        "citations": [
+          {"source_id": "url:https://techcrunch.com/2022/10/brex-pivot", "quote": "Brex drops SMB customers to focus on enterprise and scaling startups"}
+        ]
+      },
+      {
+        "name": "Ramp",
+        "note": "Strong product velocity; announced SMB expansion which is a direct competitive threat.",
+        "citations": [
+          {"source_id": "url:https://techcrunch.com/2024/03/ramp-smb", "quote": "Ramp expands downmarket with SMB-focused expense automation suite"}
+        ]
+      }
+    ],
+    "citations": [
+      {"source_id": "deck:p3", "quote": "SMB spend management is a $14B market growing at 18% CAGR"}
+    ]
+  },
+  "risks": [
+    {
+      "summary": "Long sales cycles to CFOs at SMBs may constrain capital efficiency before Series A.",
+      "citations": [
+        {"source_id": "transcript:t-00:03:45", "quote": "sales cycle length and enterprise procurement are the main blockers"}
+      ]
+    },
+    {
+      "summary": "Ramp's announced SMB expansion could commoditize the niche within 12-18 months.",
+      "citations": [
+        {"source_id": "url:https://techcrunch.com/2024/03/ramp-smb", "quote": "Ramp expands downmarket with SMB-focused expense automation suite"}
+      ]
+    },
+    {
+      "summary": "Revenue projections are unvalidated; $10k MRR has not been achieved as of the founder call.",
+      "citations": [
+        {"source_id": "transcript:t-00:01:15", "quote": "projected to hit $10k MRR by end of Q2, though we haven't reached that milestone yet"}
+      ]
+    },
+    {
+      "summary": "data insufficient",
+      "citations": []
+    }
+  ],
+  "bull": [
+    "Clear market gap exists after Brex's pivot upmarket; Synthara has 12 paying pilots validating willingness to pay. [url:https://techcrunch.com/2022/10/brex-pivot] [transcript:t-00:00:45]"
+  ],
+  "bear": [
+    "No realized MRR and a well-funded incumbent (Ramp) moving into the same niche makes the path to $1M ARR highly uncertain. [transcript:t-00:01:15] [url:https://techcrunch.com/2024/03/ramp-smb]"
+  ],
+  "recommendation": "Pursue",
+  "sources": [
+    {"source_id": "deck:p3", "title": "Synthara Pitch Deck — Market Slide", "kind": "deck"},
+    {"source_id": "deck:p7", "title": "Synthara Pitch Deck — Traction Slide", "kind": "deck"},
+    {"source_id": "deck:p12", "title": "Synthara Pitch Deck — Roadmap Slide", "kind": "deck"},
+    {"source_id": "transcript:t-00:00:45", "title": "Founder Call — Traction", "kind": "transcript"},
+    {"source_id": "transcript:t-00:01:15", "title": "Founder Call — Revenue Projection", "kind": "transcript"},
+    {"source_id": "transcript:t-00:03:45", "title": "Founder Call — Risks", "kind": "transcript"},
+    {"source_id": "url:https://techcrunch.com/2022/10/brex-pivot", "title": "TechCrunch: Brex Drops SMB Customers", "kind": "url"},
+    {"source_id": "url:https://techcrunch.com/2024/03/ramp-smb", "title": "TechCrunch: Ramp Expands to SMB", "kind": "url"}
+  ]
+}

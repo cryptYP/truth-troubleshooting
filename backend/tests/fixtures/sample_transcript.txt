@@ -1,0 +1,6 @@
+Interviewer: Tell us about Synthara and your current traction.
+Founder: We're building an AI-native spend management platform for SMBs. Right now we have 12 pilot customers and are projected to hit $10k MRR by end of Q2, though we haven't reached that milestone yet.
+Interviewer: What's your go-to-market strategy?
+Founder: We're focusing on direct sales into CFOs at companies with 20-200 employees, where existing tools like Brex and Ramp feel over-engineered.
+Interviewer: What are your biggest risks?
+Founder: Honestly, sales cycle length and enterprise procurement are the main blockers; we're also watching whether OpenAI decides to enter this space directly.

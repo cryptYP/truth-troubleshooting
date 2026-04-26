@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f4f2ee;
+  --color-foreground: #0a0a0a;
+  --color-card: #ffffff;
+  --color-card-foreground: #0a0a0a;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #0a0a0a;
+  --color-primary: #000000;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #ebe8e2;
+  --color-secondary-foreground: #0a0a0a;
+  --color-muted: #ebe8e2;
+  --color-muted-foreground: #6b6b66;
+  --color-accent: #ebe8e2;
+  --color-accent-foreground: #0a0a0a;
+  --color-destructive: #b3261e;
+  --color-destructive-foreground: #ffffff;
+  --color-border: #e2dfd8;
+  --color-input: #e2dfd8;
+  --color-ring: #0a0a0a;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-pill: 9999px;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html,
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted-foreground);
+}
+
+.dither-wave-layer {
+  animation: dither-wave-swell 9s ease-in-out infinite;
+  transform-origin: 62% 68%;
+}
+
+.dither-pixel {
+  opacity: var(--dither-base-opacity);
+  animation-name: dither-flow;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  will-change: opacity, transform;
+}
+
+@keyframes dither-flow {
+  0%,
+  100% {
+    opacity: var(--dither-min-opacity);
+    transform: translate3d(0, calc(var(--dither-drift) * -1), 0);
+  }
+  35% {
+    opacity: var(--dither-peak-opacity);
+    transform: translate3d(0, var(--dither-drift), 0);
+  }
+  60% {
+    opacity: var(--dither-base-opacity);
+    transform: translate3d(0, calc(var(--dither-drift) * 0.35), 0);
+  }
+}
+
+@keyframes dither-wave-swell {
+  0%,
+  100% {
+    transform: translate3d(0, -4px, 0) scaleY(0.995);
+  }
+  50% {
+    transform: translate3d(0, 6px, 0) scaleY(1.008);
+  }
+}
