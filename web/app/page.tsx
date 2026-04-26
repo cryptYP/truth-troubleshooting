@@ -27,9 +27,9 @@ export default function Home() {
         </h1>
         <div className="mt-12 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <p className="max-w-md text-lg leading-relaxed text-foreground/75">
-            Upload a deck and a founder call. Six Claude agents research,
-            evaluate, and write a cited Bull/Bear memo in minutes — every
-            claim links back to a source.
+            Upload a deck and a founder call/video. Our orchestration
+            researches, evaluates, and writes a cited Bull/Bear memo in
+            minutes. Every claim links back to a source.
           </p>
           <Button asChild size="lg">
             <Link href="/analyze">
