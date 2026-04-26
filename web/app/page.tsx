@@ -8,9 +8,8 @@ export default function Home() {
     <main className="relative h-screen overflow-hidden bg-background">
       <header className="absolute inset-x-0 top-0 z-40">
         <div className="mx-auto flex h-20 max-w-[1400px] items-center px-8">
-          <Link href="/" className="flex items-baseline gap-1">
+          <Link href="/">
             <span className="text-xl font-medium tracking-tight">Truth</span>
-            <span className="font-mono text-[10px] text-muted-foreground">™</span>
           </Link>
         </div>
       </header>
