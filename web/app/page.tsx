@@ -8,9 +8,8 @@ export default function Home() {
     <main className="relative h-screen overflow-hidden bg-background">
       <header className="absolute inset-x-0 top-0 z-40">
         <div className="mx-auto flex h-20 max-w-[1400px] items-center px-8">
-          <Link href="/" className="flex items-baseline gap-1">
+          <Link href="/">
             <span className="text-xl font-medium tracking-tight">Truth</span>
-            <span className="font-mono text-[10px] text-muted-foreground">™</span>
           </Link>
         </div>
       </header>
@@ -27,9 +26,9 @@ export default function Home() {
         </h1>
         <div className="mt-12 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <p className="max-w-md text-lg leading-relaxed text-foreground/75">
-            Upload a deck and a founder call. Six Claude agents research,
-            evaluate, and write a cited Bull/Bear memo in minutes — every
-            claim links back to a source.
+            Upload a deck and a founder call/video. Our orchestration
+            researches, evaluates, and writes a cited Bull/Bear memo in
+            minutes. Every claim links back to a source.
           </p>
           <Button asChild size="lg">
             <Link href="/analyze">

@@ -15,9 +15,8 @@ export default function Header({ variant = "transparent", logoOnly = false }: He
           logoOnly ? "justify-start" : "justify-between"
         }`}
       >
-        <Link href="/" className="flex items-baseline gap-1">
+        <Link href="/">
           <span className="text-xl font-medium tracking-tight">Truth</span>
-          <span className="font-mono text-[10px] text-muted-foreground">™</span>
         </Link>
         {!logoOnly && (
           <>
